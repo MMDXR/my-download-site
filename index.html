@@ -1,1 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="个人软件资源分享与下载站">
+<title>饶の下载站 - 发现有趣的软件</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Microsoft YaHei", sans-serif;
+  color: #eeeaf8;
+  background: #111322;
+}
+header {
+  padding: 22px 7%;
+  background: #191b30;
+  border-bottom: 1px solid #343653;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo { font-size: 23px; font-weight: bold; color: #bba7ff; }
+nav a {
+  color: #d9d4ee;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+.hero {
+  text-align: center;
+  padding: 75px 20px;
+  background: linear-gradient(135deg, #252344, #18283d, #292044);
+}
+.hero h1 { font-size: 36px; margin: 0 0 15px; }
+.hero p { color: #c4bfdc; line-height: 1.8; }
+.tag {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 18px;
+  border: 1px solid #9584e8;
+  border-radius: 30px;
+  color: #c7b9ff;
+}
+main { max-width: 950px; margin: auto; padding: 35px 18px; }
+.section-title { font-size: 23px; margin-bottom: 20px; }
+.card {
+  background: #1c2035;
+  border: 1px solid #383c5b;
+  border-radius: 16px;
+  padding: 23px;
+  margin-bottom: 18px;
+}
+.card h3 { margin-top: 0; color: #c6b5ff; }
+.card p { color: #b9b8ca; line-height: 1.7; }
+.download {
+  display: inline-block;
+  padding: 11px 23px;
+  background: #8974e8;
+  color: white;
+  text-decoration: none;
+  border-radius: 9px;
+  margin-top: 8px;
+}
+.download.disabled { opacity: .55; }
+footer {
+  text-align: center;
+  padding: 28px 15px;
+  color: #85859e;
+  border-top: 1px solid #343653;
+  font-size: 13px;
+}
+@media(max-width:600px) {
+  header { padding: 18px; }
+  nav a { margin-left: 9px; font-size: 12px; }
+  .hero h1 { font-size: 28px; }
+}
+</style>
+</head>
+<body>
 
+<header>
+  <div class="logo">✦ 小饶下载站</div>
+  <nav>
+    <a href="#home">首页</a>
+    <a href="#downloads">下载</a>
+    <a href="#about">关于</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>欢迎来到饶の下载站</h1>
+  <p>在数字星海中，发现有趣的软件。</p>
+  <p>一个简单、清爽的个人软件下载空间。</p>
+  <span class="tag">✧ SOFTWARE · DOWNLOAD ✧</span>
+</section>
+
+<main>
+  <h2 class="section-title" id="downloads">✦ 软件资源</h2>
+
+  <div class="card">
+    <h3>📦 软件资源一</h3>
+    <p>这里填写软件介绍、版本号和更新内容。</p>
+    <p>版本：待更新</p>
+    <a class="download disabled" href="#"
+       aria-disabled="true">下载地址待配置</a>
+  </div>
+
+  <div class="card">
+    <h3>📦 软件资源二</h3>
+    <p>这里可以放置其他软件或应用安装包。</p>
+    <p>版本：待更新</p>
+    <a class="download disabled" href="#"
+       aria-disabled="true">下载地址待配置</a>
+  </div>
+
+  <h2 class="section-title" id="about">✦ 关于本站</h2>
+  <div class="card">
+    <p>这是一个个人软件资源分享网站。</p>
+    <p>本站仅分享拥有合法分发权限的软件资源。</p>
+  </div>
+</main>
+
+<footer>
+  © 2026 小饶下载站 · Made with ♥
+</footer>
+
+</body>
+</html>
